@@ -1,5 +1,5 @@
 description: |
-  Capital transaction made by the insured persons. It includes volunatry purchases, withdrawals for and refunds of home ownerhsip promotion,
+  Capital transaction made by the insured persons. It includes volunatry purchases, withdrawals for and refunds of home ownership promotion,
   withdrawals or refunds due to divorce.
 type: object
 required:

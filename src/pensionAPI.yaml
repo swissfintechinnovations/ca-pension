@@ -32,8 +32,7 @@ info:
     unterschiedlichem Pensionierungsalter.
 
     Die in dieser Spezifikation angegebenen URLs sind nur Beispiel-URLs. Das API wird von einer Vielzahl von Pensionskassen implementiert
-    und jede Pensionskasse hat eine andere Basis-URL für das API. Die Basis-URL der jeweiligen Pensionskasse wird vom Directory API
-    geliefert.
+    und jede Pensionskasse hat eine andere Basis-URL für das API.
 
     ## Lokalisierung und Währungshinweise
 
@@ -88,7 +87,7 @@ info:
     different retirement ages.
 
     The URLs in the specification are examples only. The API is implemented by a many pension funds and each pension fund has an individual
-    base URL for the API. The base URL of a specific pension fund is provided by the directory API.
+    base URL for the API.
 
     ## Localization and Currency Notes
 
